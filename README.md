@@ -28,3 +28,7 @@ A collection of generative art, interactive visuals, and procedural animations b
    ```bash
    git clone [https://github.com/myself-rehan01/python-creative-graphics.git](https://github.com/myself-rehan01/python-creative-graphics.git)
    cd python-creative-graphics
+2. **Run any of the scripts:**
+   python heart.py
+   python generate_lily_animation.py
+   python drops.py
