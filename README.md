@@ -25,10 +25,14 @@ A collection of generative art, interactive visuals, and procedural animations b
 ## 🚀 How to Run
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/myself-rehan01/python-creative-graphics.git](https://github.com/myself-rehan01/python-creative-graphics.git)
-   cd python-creative-graphics
+```bash
+git clone https://github.com/myself-rehan01/python-creative-graphics.git
+cd python-creative-graphics
+```
+
 2. **Run any of the scripts:**
-   python heart.py
-   python generate_lily_animation.py
-   python drops.py
+```bash
+python heart.py
+python generate_lily_animation.py
+python drops.py
+```
